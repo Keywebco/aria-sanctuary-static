@@ -10,8 +10,8 @@ The public home of Aria, the Heart of the NextXus Federation: its creative intel
 
 ## Live
 
-https://keywebco.github.io/aria-sanctuary-static/
+https://next-xus.net/aria-sanctuary-static/
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
